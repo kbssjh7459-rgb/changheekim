@@ -27,7 +27,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-fc8355d3cd",
@@ -42,11 +42,11 @@
     "lat": 37.57577125294095,
     "lng": 126.88127742009968,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261008193330492800",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261113175529145560",
     "phone": "02-300-5576",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-d8ba9439d6",
@@ -65,7 +65,7 @@
     "phone": "02-2240-8782",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-e931967e8d",
@@ -84,7 +84,7 @@
     "phone": "02-2240-8782",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-0d4137558c",
@@ -99,7 +99,7 @@
     "lat": 37.51557,
     "lng": 126.91228,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261021133035298865",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125124756357792",
     "phone": "02-2670-3764",
     "policy": {
       "residency": {
@@ -115,7 +115,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-276ca93370",
@@ -134,7 +134,7 @@
     "phone": "02-2181-1180",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-20dd672140",
@@ -153,7 +153,7 @@
     "phone": "열쇠 및 장소문의 : 02-3780-0501, 예약문의 : 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-889a8cf2fc",
@@ -172,7 +172,7 @@
     "phone": "열쇠 및 장소문의 : 02-3780-0501, 예약문의 : 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-5288d54ca2",
@@ -191,7 +191,7 @@
     "phone": "장소,이용: 02-3780-0521/예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-92a6c9fc17",
@@ -210,7 +210,7 @@
     "phone": "장소,이용: 02-3780-0521/예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-be1eb4c408",
@@ -229,7 +229,7 @@
     "phone": "장소 및 이용: 02-3780-0531/ 예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-6c9ff404be",
@@ -248,7 +248,7 @@
     "phone": "장소 및 이용: 02-3780-0541 / 예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-a8c2c23335",
@@ -267,7 +267,7 @@
     "phone": "장소 및 이용: 02-3780-0551/ 예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-ab4d97313d",
@@ -286,7 +286,7 @@
     "phone": "장소,이용: 02-3780-0551/예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-92329337cf",
@@ -305,7 +305,7 @@
     "phone": "장소 및 이용: 02-3780-0581/ 예약:02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-2cab9abecc",
@@ -324,7 +324,7 @@
     "phone": "장소 및 이용: 02-3780-0601/ 예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-a5f157faa5",
@@ -339,7 +339,7 @@
     "lat": 37.50873991229815,
     "lng": 126.85558854790993,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261012100842313151",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261114112647893898",
     "phone": "02-2678-9115",
     "policy": {
       "residency": {
@@ -357,7 +357,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-2490d42623",
@@ -376,7 +376,7 @@
     "phone": "02-2211-2568",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-76566db62f",
@@ -391,7 +391,7 @@
     "lat": 37.52707,
     "lng": 126.83021,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260826112728808132",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260908142155150034",
     "phone": "02-2604-3004",
     "policy": {
       "residency": {
@@ -407,7 +407,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-7fbf67c501",
@@ -426,26 +426,27 @@
     "phone": "02-2128-2966",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
-    "id": "venue-bcfe96de0e",
-    "name": "서울어린이대공원 잔디축구장",
-    "district": "광진구",
+    "id": "venue-8734e5ec56",
+    "name": "고척스카이돔",
+    "district": "구로구",
     "operator": "확인 필요",
     "sports": [
-      "축구"
+      "축구",
+      "풋살"
     ],
-    "surface": "인조잔디",
+    "surface": "기타",
     "hasNightLighting": false,
-    "lat": 37.54784800614607,
-    "lng": 127.08438479753575,
+    "lat": 37.49683,
+    "lng": 126.8669,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261114163700927671",
-    "phone": "02-450-9321",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260921073058207298",
+    "phone": "02-2128-2352",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-1d3b71673c",
@@ -464,26 +465,7 @@
     "phone": "02-2128-2966",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
-  },
-  {
-    "id": "venue-43d4d808a0",
-    "name": "마루공원",
-    "district": "강남구",
-    "operator": "확인 필요",
-    "sports": [
-      "풋살"
-    ],
-    "surface": "기타",
-    "hasNightLighting": false,
-    "lat": 37.49523951079615,
-    "lng": 127.08065924405156,
-    "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S210216132040479531",
-    "phone": "02-445-9705",
-    "coverage": "LINK_ONLY",
-    "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-200f7b3e52",
@@ -502,27 +484,26 @@
     "phone": "02-3488-2048",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
-    "id": "venue-8734e5ec56",
-    "name": "고척스카이돔",
-    "district": "구로구",
+    "id": "venue-bcfe96de0e",
+    "name": "서울어린이대공원 잔디축구장",
+    "district": "광진구",
     "operator": "확인 필요",
     "sports": [
-      "풋살",
       "축구"
     ],
-    "surface": "기타",
+    "surface": "인조잔디",
     "hasNightLighting": false,
-    "lat": 37.49683,
-    "lng": 126.8669,
+    "lat": 37.54784800614607,
+    "lng": 127.08438479753575,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260622103128958995",
-    "phone": "02-2128-2352",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261114161226450488",
+    "phone": "02-450-9321",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-9d72aae284",
@@ -542,7 +523,7 @@
     "phone": "02-2155-6211",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-03812ea750",
@@ -561,7 +542,7 @@
     "phone": "02-337-7315",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-cd3b2cf705",
@@ -580,7 +561,7 @@
     "phone": "02-2155-6211",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-b2845cc29f",
@@ -596,11 +577,11 @@
     "lat": 37.5145306282857,
     "lng": 126.952430150008,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261023133152667001",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127141305287845",
     "phone": "02-820-9440",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-7948e9b67e",
@@ -630,7 +611,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-d5685bf0d7",
@@ -649,26 +630,43 @@
     "phone": "02-445-9705",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
-    "id": "venue-91399de3d1",
-    "name": "탄천센터",
+    "id": "venue-43d4d808a0",
+    "name": "마루공원",
     "district": "강남구",
+    "operator": "확인 필요",
+    "sports": [
+      "풋살"
+    ],
+    "surface": "기타",
+    "hasNightLighting": false,
+    "lat": 37.49523951079615,
+    "lng": 127.08065924405156,
+    "channel": "SEOUL_YEYAK",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S210216131458353106",
+    "phone": "02-445-9705",
+    "coverage": "LINK_ONLY",
+    "source": "API",
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
+  },
+  {
+    "id": "venue-5759077e69",
+    "name": "손기정문화체육센터 축구장",
+    "district": "중구",
     "operator": "확인 필요",
     "sports": [
       "축구"
     ],
     "surface": "기타",
     "hasNightLighting": false,
-    "lat": 37.4972726699605,
-    "lng": 127.076439691178,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S210216141632920566",
-    "phone": "02-445-9705",
+    "reserveUrl": "https://www.e-junggu.or.kr/fmcs/314?action=list&amp;facilities_type=C&amp;base_date=20261201&amp;center=JUNGGU06&amp;type=&amp;part=08&amp;place=7",
+    "phone": "02-2280-8450",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-feeef9b284",
@@ -683,11 +681,11 @@
     "lat": 37.544040881252,
     "lng": 126.961645170164,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261015172724154213",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119112731335665",
     "phone": "02-713-1410",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-c42a93aa15",
@@ -706,7 +704,7 @@
     "phone": "02-3153-9874",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-bd24beeaca",
@@ -725,7 +723,7 @@
     "phone": "02-820-9440",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-381bf55c29",
@@ -743,7 +741,7 @@
     "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222171835404371",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-c1820dde3e",
@@ -761,7 +759,7 @@
     "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251222173224142867",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-e1e0f7e2c5",
@@ -780,7 +778,7 @@
     "phone": "장소,이용: 02-3780-0551/예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-d58f8efea8",
@@ -799,7 +797,7 @@
     "phone": "장소,이용: 02-3780-0611/예약: 02-3780-0873",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-8d80f76669",
@@ -818,7 +816,7 @@
     "phone": "02-2211-2568",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-6363231d13",
@@ -837,26 +835,7 @@
     "phone": "02-2127-4714",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
-  },
-  {
-    "id": "venue-cfe627c4be",
-    "name": "구일역 하부 풋살장",
-    "district": "구로구",
-    "operator": "확인 필요",
-    "sports": [
-      "풋살"
-    ],
-    "surface": "기타",
-    "hasNightLighting": false,
-    "lat": 37.49509,
-    "lng": 126.87103,
-    "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S190522144836251426",
-    "phone": "02-860-2922",
-    "coverage": "LINK_ONLY",
-    "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-371268f9c6",
@@ -875,24 +854,26 @@
     "phone": "02-450-9779",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
-    "id": "venue-5759077e69",
-    "name": "손기정문화체육센터 축구장",
-    "district": "중구",
+    "id": "venue-cfe627c4be",
+    "name": "구일역 하부 풋살장",
+    "district": "구로구",
     "operator": "확인 필요",
     "sports": [
-      "축구"
+      "풋살"
     ],
     "surface": "기타",
     "hasNightLighting": false,
+    "lat": 37.49509,
+    "lng": 126.87103,
     "channel": "SEOUL_YEYAK",
-    "reserveUrl": "https://www.e-junggu.or.kr/fmcs/314?action=list&amp;facilities_type=C&amp;base_date=20261101&amp;center=JUNGGU06&amp;type=&amp;part=08&amp;place=7",
-    "phone": "02-2280-8450",
+    "reserveUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S190522144836251426",
+    "phone": "02-860-2922",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-a2e4301910",
@@ -909,7 +890,7 @@
     "phone": "02-2280-8399",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-244bcc8e47",
@@ -926,7 +907,7 @@
     "phone": "02-901-5044",
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:49.561Z"
+    "lastFetchedAt": "2026-12-07T04:47:11.228Z"
   },
   {
     "id": "venue-4dba921e0a",
@@ -967,7 +948,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:45.560Z"
+    "lastFetchedAt": "2026-12-07T04:47:06.658Z"
   },
   {
     "id": "venue-e50e70f19d",
@@ -1004,7 +985,7 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:45.560Z"
+    "lastFetchedAt": "2026-12-07T04:47:06.658Z"
   },
   {
     "id": "venue-e2bfaf64e5",
@@ -1037,6 +1018,6 @@
     },
     "coverage": "LINK_ONLY",
     "source": "API",
-    "lastFetchedAt": "2026-11-30T04:38:45.560Z"
+    "lastFetchedAt": "2026-12-07T04:47:06.658Z"
   }
 ]
